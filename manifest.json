@@ -1,0 +1,18 @@
+{
+  "name": "煮发烤后段员工考核刷题",
+  "short_name": "考核刷题",
+  "description": "煮发烤后段员工考核手机刷题、模拟考试、错题专攻与速记表",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#1677FF",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
